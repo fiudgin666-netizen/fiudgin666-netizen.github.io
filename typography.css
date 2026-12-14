@@ -1,0 +1,111 @@
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("assets/fonts/unbounded/cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("assets/fonts/unbounded/cyrillic.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("assets/fonts/unbounded/latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("assets/fonts/unbounded/latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Onest';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("assets/fonts/onest/cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: 'Onest';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("assets/fonts/onest/cyrillic.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Onest';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("assets/fonts/onest/latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Onest';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("assets/fonts/onest/latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root{
+ --display:"Unbounded",Arial,sans-serif;
+ --body:"Onest",Arial,sans-serif;
+ --hero:clamp(2rem,5.36vw,4.95rem);
+ --restaurant:clamp(1.7rem,4.05vw,3.72rem);
+ --section:clamp(1.85rem,3.04vw,2.88rem);
+ --tracking:-.047em;
+}
+body{font-family:var(--body);font-size:clamp(1rem,1.14vw,1.1rem);font-weight:400;line-height:1.55;letter-spacing:-.012em}
+.brand,h1,h2{font-family:var(--display);letter-spacing:var(--tracking)}
+.brand{font-size:clamp(1.18rem,1.7vw,1.58rem);line-height:1.15;font-weight:800;letter-spacing:-.04em}
+h1,.product h1{font-weight:700;font-size:var(--hero);line-height:1.11}
+.product h1{font-size:var(--restaurant)}
+h2{font-size:var(--section);font-weight:600;line-height:1.17;text-wrap:balance}
+h1,h2,h3,summary{overflow-wrap:anywhere}
+h3,summary{font-size:clamp(1.2rem,1.85vw,1.8rem);font-weight:700;line-height:1.23;letter-spacing:-.028em}
+strong,b,.cost,.plans h3,.receipt strong,details p:nth-of-type(2){font-weight:700}
+.cost{font-size:clamp(1.8rem,2.85vw,2.65rem);letter-spacing:-.04em;font-variant-numeric:lining-nums tabular-nums}
+p{font-size:clamp(1rem,1.32vw,1.17rem);line-height:1.58}
+.hero p{font-size:clamp(1.04rem,1.5vw,1.34rem);line-height:1.48;max-width:25.5em}
+nav{font-weight:500;font-size:clamp(.83rem,1.1vw,1rem);letter-spacing:-.012em}
+button,.btn,.link,.label,legend,label,fieldset label{font-weight:600}
+.btn{line-height:1.18;letter-spacing:-.008em}
+.btn span,.preview span{font-weight:400}
+.label{font-size:clamp(.64rem,.85vw,.78rem);line-height:1.45;letter-spacing:.115em}
+input,textarea,select{font-family:var(--body);font-weight:400}
+.intro>*,.split>*,.feature>*,.cards>*,.plans>*{min-width:0}
+@media(max-width:920px){
+ nav{font-size:1.1rem}
+ .split h2{font-size:clamp(1.54rem,3.15vw,1.86rem)}
+}
+@media(max-width:740px){
+ :root{--hero:clamp(1.94rem,10.4vw,4.35rem);--restaurant:clamp(1.55rem,8.42vw,3.6rem);--section:clamp(1.45rem,6.6vw,2.35rem)}
+ .split h2{font-size:var(--section)}
+ .brand{font-size:clamp(.9rem,4.3vw,1.2rem)}
+ .hero p{font-size:clamp(1rem,4.3vw,1.14rem)}
+ .cost{font-size:clamp(1.68rem,7.65vw,2.14rem)}
+ .btn{min-height:42px}
+ footer.bar{gap:5px}
+}
+@media(max-width:360px){
+ .brand svg{width:19px}
+ .bar .btn{padding-inline:9px}
+ .toggle{width:26px}
+ .actions .btn{padding-inline:10px}
+}
+@media(min-width:741px) and (max-width:920px){.art img{width:100%}}

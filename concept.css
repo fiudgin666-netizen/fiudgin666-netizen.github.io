@@ -1,0 +1,40 @@
+.wrap{width:min(91%,1340px)}
+header{background:#f7f9ffed}
+.hero{background:radial-gradient(ellipse at 85% 80%,#c6d6ff,transparent 50%),linear-gradient(160deg,#f7f9ff 20%,#e9efff)}
+.intro{display:block;padding:0;min-height:clamp(570px,53vw,790px)}
+.intro>div:first-child{position:static;padding:2.8vw 0 4.6vw;animation:none}
+.word{font:800 min(17.65vw,260px)/.93 var(--display);letter-spacing:-.039em;color:var(--blue);margin-left:-.04em;position:relative;width:max-content;transform-origin:left center;transform:scaleX(var(--fit,1))}
+.intro h1{font-weight:700;font-size:min(4.42vw,67px);line-height:1.05;letter-spacing:-.042em;margin:4.8vw 0 20px;position:relative;z-index:1}
+.intro em{color:var(--ink)}
+.intro h1 em:after{content:"";display:inline-block;width:.19em;height:.19em;background:var(--blue);margin-left:.07em;vertical-align:baseline}
+.intro p,.intro .actions{margin-left:6vw;position:relative;z-index:1}
+.intro p{max-width:25em;line-height:1.46}
+p,.hero p{font-size:clamp(16px,1.26vw,18px)}
+.intro .actions{margin-top:25px}
+.art{position:absolute;right:-1.8%;top:26%;width:41%;rotate:19deg}
+.art img{width:100%}
+.btn{border-radius:5px}
+h2{letter-spacing:-.06em;line-height:1.1;font-weight:700}
+@media(min-width:1500px){.intro>div:first-child{padding:42px 0 68px}.intro h1{margin-top:72px}.intro p,.intro .actions{margin-left:84px}}
+@media(min-width:741px) and (max-width:1050px){.intro p,.intro .actions{margin-left:0;max-width:52%}.art{top:32%}.intro h1{margin-top:7vw}}
+@media(max-width:740px){
+.intro{min-height:0;padding-bottom:0}
+.intro>div:first-child{padding:26px 0 46px}
+.word{font-size:17.5vw}
+.art{width:min(64vw,290px);top:calc(22px + 13vw);right:2%}
+.intro h1{margin: min(64vw,302px) 0 18px;font-size:clamp(25px,7.72vw,50px)}
+.intro p,.intro .actions{margin-left:4vw}
+.intro p{max-width:22em}
+.intro .actions{margin-top:20px}
+}
+
+/* Единые акценты концепции C за пределами главного экрана */
+.block .label:before,.product .label:before{margin-left:0;border-radius:0;box-shadow:none}
+.block .label,.product .label{letter-spacing:.1em}
+.plans article,.roles article,.receipt,.preview,dialog,.screen{border-radius:10px}
+select,fieldset label,.preview span,dialog button,summary i{border-radius:5px}
+.product h1{letter-spacing:-.042em;line-height:1.08}
+.product h1 em{color:var(--blue)}
+.plans .cost,.receipt .cost{letter-spacing:-.045em}
+.plans article:last-child,.receipt{background:linear-gradient(145deg,#f5f8ff,#d8e3ff)}
+@media(min-width:1051px){.product p,.product .actions{margin-left:3vw}.product p{max-width:23em}}

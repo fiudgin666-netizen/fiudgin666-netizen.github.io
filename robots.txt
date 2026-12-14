@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://fiudgin666-netizen.github.io/sitemap.xml
+Sitemap: https://fiudgin.ru/sitemap.xml

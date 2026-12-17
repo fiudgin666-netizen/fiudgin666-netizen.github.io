@@ -37,3 +37,29 @@ html:has(.life-dialog[open]) { overflow:hidden; }
 @media(prefers-reduced-motion:reduce){.life-enter{animation:none}}
 
 
+.life-picture {
+  position:relative; isolation:isolate; perspective:1150px; padding:54px 0;
+  background:radial-gradient(ellipse closest-side,#498eff99,transparent 100%);
+}
+.life-picture::before {
+  content:"";position:absolute;z-index:-1;width:165%;height:45%;border-radius:100%;
+  transform:rotate(-38deg);border-top:1px solid #96d2ff88;
+  background:linear-gradient(180deg,#217bff55,transparent 26%);
+  box-shadow:0 -22px 60px -26px #398fff;
+  mask-image:linear-gradient(90deg,transparent,#000 35%,#000 68%,transparent);
+}
+.life-device {
+  width:min(68%,265px);aspect-ratio: .477;position:relative;container-type:inline-size;
+  transform:rotateZ(11deg) rotateY(-23deg) rotateX(6deg);
+  border-radius:16% / 7.63%;
+  background:linear-gradient(120deg,#fff,#718296 12%,#212731 36%,#e5f4ff 57%,#495569 72%,#badbff);
+  box-shadow:1px 0 #bcd4f3,2px 0 #475772,4px 1px #495770,6px 1px #36425a,8px 2px #263349,10px 2px #1d283b,11px 2px #9ab7dc,16px 14px 20px #01061688,34px 44px 55px #0009,-7px -6px 30px #418cff55;
+}
+.life-device::after {content:"";position:absolute;right:-9px;top:31%;height:13%;width:5px;border-radius:5px;background:linear-gradient(90deg,#202839,#a3adc0,#3d4656);box-shadow:1px 1px 2px black}
+.life-glass {position:absolute;inset:2px;border-radius:15.5% / 7.4%;background:#050810;overflow:hidden;box-shadow:inset 0 0 0 1px #3a4150}
+.life-picture .life-glass img {position:absolute;inset:7% 2.6% auto;width:94.8%;height:90%;object-fit:cover;object-position:top;mask-image:linear-gradient(transparent,#000 3%,#000 95%,transparent);border-radius:0}
+.life-glass::before {content:"";position:absolute;top:2.1%;left:33%;width:34%;height:4%;border-radius:40px;background:radial-gradient(circle at 88% 50%,#4462a3 0.7%,#141e34 4%,#010207 6%);box-shadow:0 0 1px #647189}
+.life-glass::after {content:"";position:absolute;inset:0;background:linear-gradient(125deg,#fff2,transparent 23%,transparent 55%,#bbdfff0d 68%,transparent 82%)}
+@media(max-width:740px){.life-picture{padding:26px 0 48px}.life-device{width:min(61%,235px)}}
+.life-picture .life-glass img {height:85.5%;mask-image:linear-gradient(transparent,#000 3%,#000 100%)}
+.life-glass::after {background:linear-gradient(125deg,#fff2,transparent 23%,transparent 55%,#bbdfff0d 68%,transparent 82%),linear-gradient(#ccd6ea,#ccd6ea) center 97% / 31% 3px no-repeat}

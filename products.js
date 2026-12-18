@@ -26,6 +26,10 @@
     video.muted = true;
     player.showModal();
     video.src = opener.href;
+    // Keep native controls available if the browser blocks playback.
+    video.play().catch(() => {
+      if (player.open && video.paused) video.focus();
+    });
     close.focus();
   });
 

@@ -25,14 +25,14 @@ if(show){
   pic.loading='eager'
   const monitor=document.createElement('span'),phone=document.createElement('span')
   const mobile=document.createElement('img')
-  mobile.src='assets/'+['coffee','auto','barber'][current]+'.webp'
+  mobile.src='assets/'+card.dataset.mobile+'.webp'
   mobile.alt=''
   monitor.className='monitor'
   phone.className='handset'
   arrow.className='zoomMark'
   monitor.append(pic);phone.append(mobile)
   zoom.replaceChildren(monitor,phone,arrow)
-  view.dataset.project=current
+  view.dataset.project=card.dataset.project
   zoom.setAttribute('aria-label','Увеличить '+card.querySelector('h3').textContent)
   show.querySelector('.project-nav span').textContent='0'+(current+1)+' / 03　'+card.querySelector('h3').textContent
  }

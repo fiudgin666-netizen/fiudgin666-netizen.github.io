@@ -90,6 +90,6 @@
   if(last!==total.textContent && motion.matches)total.animate([{opacity:.35,transform:'translateY(7px)'},{opacity:1,transform:'none'}],{duration:290})
   last=total.textContent
  }
- new MutationObserver(sync).observe(total,{childList:true})
+ new MutationObserver(sync).observe(one('#item'),{childList:true})
  sync()
 })()

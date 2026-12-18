@@ -93,6 +93,14 @@ function refresh(){
 }
 product.onchange=extras.onchange=refresh
 refresh()
+document.querySelectorAll('#services a[data-service]').forEach(link=>{
+  link.addEventListener('click',()=>{
+    const service=link.dataset.service
+    if(service in services) product.value=service
+    else if(!(product.value in sites)) product.selectedIndex=0
+    refresh()
+  })
+})
 document.querySelectorAll('.planQuote, .plans a[data-topic]').forEach(link=>link.onclick=()=>{
   product.value=link.closest('article').querySelector('h3').textContent
   refresh()

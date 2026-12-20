@@ -1,0 +1,58 @@
+#portfolio .try-start,#try-project button,#try-project a{
+  position:static;display:inline-flex;align-items:center;justify-content:center;
+  min-height:44px;width:auto;height:auto;cursor:pointer;font:600 16px/1.25 Onest,Arial,sans-serif;
+  background:#184fdc;color:white;padding:12px 18px;border:0;border-radius:13px;text-decoration:none
+}
+#portfolio .try-start:hover,#try-project button:hover{background:#1036a4}
+#portfolio .showcase>.try-start{display:flex;margin:16px auto 0}
+#portfolio article .try-start{margin-top:auto;grid-column:1/-1;grid-row:5}
+#portfolio article .try-start+.link{margin-top:0}
+.quote-example{font-size:15px;margin:0 0 12px;color:inherit}
+html:has(#try-project[open]){overflow:hidden}
+#try-project{
+  --accent:#ffc947;position:fixed;inset:0;margin:auto;padding:0;
+  width:min(850px,94vw);max-width:none;height:fit-content;max-height:92dvh;
+  color:#fff;background:#10151d;overflow:auto;border-radius:24px;border:1px solid #ffffff24;
+  font:400 16px/1.4 Onest,Arial,sans-serif;overscroll-behavior:contain
+}
+#try-project[open]{display:grid;grid-template-columns:37% 1fr}
+#try-project::backdrop{background:#050b1bba;backdrop-filter:blur(6px)}
+#try-project[data-kind=coffee]{--accent:#ffbd7f;background:#1b1411}
+#try-project[data-kind=barber]{--accent:#eac88a;background:#191715}
+#try-project .try-cover{background:linear-gradient(transparent 40%,#000c),url(assets/demo-2.webp) center/cover;display:flex;align-items:flex-end;padding:28px}
+#try-project[data-kind=coffee] .try-cover{background-image:linear-gradient(transparent 40%,#000c),url(assets/demo-0.webp)}
+#try-project[data-kind=barber] .try-cover{background-image:linear-gradient(transparent 40%,#000c),url(assets/demo-1.webp)}
+#try-project .try-cover button{position:absolute;right:12px;top:12px;background:#000a;color:white;width:44px;font-size:28px;padding:0;border-radius:50%}
+#try-heading{font:700 clamp(22px,3vw,32px)/1.1 Onest,Arial,sans-serif;letter-spacing:-.03em}
+#try-project .try-body{padding:34px 32px;min-width:0}
+#try-project small{display:block;color:#d1d3d7;font-size:14px;max-width:85%;margin:0 0 18px}
+#try-project fieldset{display:flex;flex-wrap:wrap;gap:7px;border:none;padding:0;min-width:0;margin:0 0 15px}
+#try-project legend{font-size:15px;padding:0;margin-bottom:6px;color:#e7e7e7}
+#try-project label{display:inline-flex;position:relative;cursor:pointer;padding:0;margin:0}
+#try-project input{position:absolute;width:1px;height:1px;opacity:0}
+#try-project label span{padding:10px 13px;border-radius:11px;background:#ffffff0d;border:1px solid #ffffff28;font-size:15px;min-height:42px}
+#try-project input:checked+span{border-color:var(--accent);color:var(--accent);background:#ffffff12}
+#try-project input:focus-visible+span,#try-project :focus-visible{outline:2px solid white;outline-offset:2px}
+#try-project output{display:block;font-size:18px;font-weight:600;margin:18px 0}
+#try-project .try-submit{background:var(--accent);color:#141414;width:100%;min-height:50px}
+#try-project .try-submit:hover{filter:brightness(1.1)}
+#try-project a{margin-top:12px;padding:8px 0;color:#fff;background:none;text-decoration:underline;text-underline-offset:5px}
+#try-project .try-result:not(:empty){margin:30px 0;display:grid;gap:14px}
+#try-project .try-result b{font-size:22px;color:var(--accent)}
+#try-project .try-result button{background:#ffffff18}
+#try-project form[hidden]{display:none}
+@media(max-width:760px){
+ #try-project[open]{display:block}
+ #try-project .try-cover{height:clamp(92px,17dvh,150px);padding:16px}
+ #try-project .try-body{padding:16px}
+ #try-project label span{font-size:14px;padding:10px}
+ #try-project small{max-width:100%}
+ #try-project fieldset{margin-bottom:10px}
+ #portfolio article .try-start{width:100%}
+ #portfolio .showcase>.try-start{font-size:14px}
+}
+#try-project form:not([hidden]){display:block}
+#try-project fieldset label{background:transparent;border:0;box-shadow:none;min-width:0}
+#try-project input:checked+span{background:var(--accent);color:#171717}
+#try-project fieldset label span{display:flex;align-items:center}
+#try-project a{font-family:Onest,Arial,sans-serif}

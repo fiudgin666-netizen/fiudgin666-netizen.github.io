@@ -27,7 +27,12 @@
     });
     const tag = document.createElement("script");
     tag.async = true;
-    tag.src = "https://mc.yandex.ru/metrika/tag.js";
+    tag.src = `https://mc.yandex.ru/metrika/tag.js?id=${counter}`;
+    if (new URLSearchParams(location.search).get("utm_source") === "internal_test") {
+      document.addEventListener(`yacounter${counter}inited`, () => console.info("FIUDGIN analytics ready:", counter), { once: true });
+      tag.addEventListener("load", () => console.info("FIUDGIN analytics script loaded:", counter), { once: true });
+      tag.addEventListener("error", () => console.warn("FIUDGIN analytics script blocked or unavailable"), { once: true });
+    }
     document.head.appendChild(tag);
   }
   function show() { panel.hidden = false; settings.setAttribute("aria-expanded", "true"); }
